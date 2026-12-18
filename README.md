@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.svg" alt="Marvella Finance Corporation" width="360">
+  <img src=".github/readme-logo.svg" alt="Marvella Finance Corporation" width="480">
 </p>
 
 <p align="center">
